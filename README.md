@@ -45,3 +45,7 @@ shared logic in `internal/`.
   in Flutter and prove design↔app parity with scripts only: token/icon generation, a
   layout dump, an id-paired comparator with a baseline gate, mutation tests and a pixel
   fallback. Ships the Python tools and the Flutter test templates.
+- [obscura](skills/obscura/SKILL.md) — drive the Obscura Rust headless browser:
+  fetch/render pages, dump text/markdown/links/assets, screenshots and PDFs, parallel
+  scraping, and CDP automation with Puppeteer/Playwright, including stealth mode,
+  proxies, timeouts and private-network rules.
