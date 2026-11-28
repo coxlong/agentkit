@@ -163,7 +163,7 @@ obscura serve --port 9222
 | `--ready-file <PATH>` | — | Publish bound address after startup (`--workers 1`) |
 | `--allow-file-access` | off | Permit `file://` navigation |
 | `--storage-dir <DIR>` | — | Persist cookies + localStorage |
-| `--font-dir <DIR>` | — | Extra fonts, repeatable (render build) |
+| `--font-dir <DIR>` | — | Extra fonts, repeatable (render build); required for CJK/non-Latin glyphs — system fonts are not loaded |
 | `--proxy`, `--user-agent`, `--stealth`, `--allow-private-network`, `-q`, `-v` | — | Global flags |
 
 Puppeteer (use `puppeteer-core`, not `puppeteer`):
